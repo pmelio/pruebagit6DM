@@ -1,5 +1,6 @@
 public class Alumno {
      private String nombre;
-     private int edad;
+     private double edad;
      private String email;
+     private String tfno;
 }
