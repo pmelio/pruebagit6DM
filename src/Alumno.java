@@ -3,4 +3,5 @@ public class Alumno {
      private int edad;
      private String email;
      private String apellidos;
+     private String tfno;
 }
